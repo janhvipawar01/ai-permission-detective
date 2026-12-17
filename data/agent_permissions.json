@@ -1,0 +1,10 @@
+{
+    "agent_id": "document_agent_01",
+    "agent_name": "Document Assistant Agent",
+    "assigned_permissions": [
+        "read_documents",
+        "write_documents",
+        "delete_documents",
+        "share_documents"
+    ]
+}
