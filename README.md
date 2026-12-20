@@ -17,7 +17,7 @@
 
 <br>
 
-![AI Permission Detective dashboard](screenshots/01-homepage.png)
+![AI Permission Detective dashboard](screenshots/01-homepage.png.png)
 
 </div>
 
@@ -39,7 +39,6 @@
 - [Configuration](#-configuration)
 - [Running Tests](#-running-tests)
 - [Troubleshooting](#-troubleshooting)
-- [Roadmap](#-roadmap)
 - [Limitations and Security Disclaimer](#️-limitations-and-security-disclaimer)
 - [Learning Outcomes](#-learning-outcomes)
 - [License](#-license)
@@ -138,37 +137,37 @@ AI Permission Detective finds exactly this kind of gap and tells you what to rem
 ### 1. Application dashboard
 The landing view: what the tool does, how it works, and the entry point for a new assessment.
 
-![Application Dashboard](screenshots/01-homepage.png)
+![Application Dashboard](screenshots/01-homepage.png.png)
 
 ### 2. Task input and agent configuration
 The agent under review, its assigned permissions, and the task description box.
 
-![Task Input](screenshots/02-task-input.png)
+![Task Input](screenshots/02-task-input.png.png)
 
 ### 3. Permission analysis
 A verdict banner, an over-privilege meter, summary statistics and every permission marked as needed or not needed.
 
-![Permission Analysis](screenshots/03-permission-analysis.png)
+![Permission Analysis](screenshots/03-permission-analysis.png.png)
 
 ### 4. Risk assessment
 Individual permission risks and risky combinations, each with a plain-language explanation.
 
-![Risk Assessment](screenshots/04-risk-assessment.png)
+![Risk Assessment](screenshots/04-risk-assessment.png.png)
 
 ### 5. Attack-path analysis
 Modeled routes through which assigned permissions could expose data.
 
-![Attack Path Analysis](screenshots/05-attack-paths.png)
+![Attack Path Analysis](screenshots/05-attack-paths.png.png)
 
 ### 6. Security recommendations
 What to remove, review or keep, with the reason for each decision.
 
-![Recommendations](screenshots/06-recommendations.png)
+![Recommendations](screenshots/06-recommendations.png.png)
 
 ### 7. Final audit report
 The security verdict, key counts and the final least-privilege recommendation.
 
-![Audit Report](screenshots/07-audit-report.png)
+![Audit Report](screenshots/07-audit-report.png.png)
 
 ---
 
@@ -491,24 +490,6 @@ python -m tests.test_attack_paths
 | **`ModuleNotFoundError: No module named 'src'`** | Run the app from the project root (the folder containing `app.py`). |
 | **Page looks light or widgets look wrong** | Make sure `.streamlit/config.toml` sits next to `app.py`, then restart Streamlit. |
 | **Permission shows "Unnamed item"** | Open **Report → Detailed findings** to inspect the raw data and confirm the key names returned by the audit engine. |
-
----
-
-## 🚀 Roadmap
-
-- [x] Natural-language task understanding with a local LLM
-- [x] Required vs. assigned permission comparison
-- [x] Risk assessment and risky-combination detection
-- [x] NetworkX attack-path modeling
-- [x] Streamlit dashboard with downloadable audit report
-- [ ] **Application-level permission auditing** for mobile and desktop apps
-- [ ] **Dynamic permission discovery** from real enterprise sources instead of static JSON
-- [ ] **Advanced attack graphs** with dependency-based analysis
-- [ ] **Persistent audit history** with SQLite or another database
-- [ ] **MCP integrations** with real enterprise tools and services
-- [ ] **Human-in-the-loop approval** before permission changes
-- [ ] **Policy-based access control** with customizable organizational policies
-- [ ] **Dashboard enhancements** such as audit history, trends and risk visualization
 
 ---
 
